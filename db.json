@@ -1,0 +1,229 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "nombre": "Sofia",
+      "apellidos": "Rodriguez",
+      "correo": "sofia.rodriguez@techcorp.com",
+      "foto": "https://images.unsplash.com/photo-1494790108755-2616c28470cf?w=400",
+      "perfil": "Administrador de Bases de Datos",
+      "intereses": "machine learning, datos, análisis"
+    },
+    {
+      "id": 2,
+      "nombre": "Alejandro",
+      "apellidos": "Martinez",
+      "correo": "alex.martinez@devstudio.io",
+      "foto": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400",
+      "perfil": "Desarrollador Frontend",
+      "intereses": "react, javascript, ui/ux"
+    },
+    {
+      "id": 3,
+      "nombre": "Isabella",
+      "apellidos": "Torres",
+      "correo": "isabella.torres@webapp.dev",
+      "foto": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400",
+      "perfil": "Desarrollador Frontend",
+      "intereses": "vue, css, diseño"
+    },
+    {
+      "id": 4,
+      "nombre": "Carlos",
+      "apellidos": "Hernandez",
+      "correo": "carlos.hernandez@dataflow.com",
+      "foto": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400",
+      "perfil": "Ingeniero de Datos",
+      "intereses": "python, big data, analytics"
+    },
+    {
+      "id": 5,
+      "nombre": "Valentina",
+      "apellidos": "Lopez",
+      "correo": "valentina.lopez@frontend.dev",
+      "foto": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400",
+      "perfil": "Desarrollador Frontend",
+      "intereses": "angular, typescript, testing"
+    },
+    {
+      "id": 6,
+      "nombre": "Diego",
+      "apellidos": "Fernandez",
+      "correo": "diego.fernandez@qatech.com",
+      "foto": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400",
+      "perfil": "QA Tester",
+      "intereses": "testing, automatización, calidad"
+    },
+    {
+      "id": 7,
+      "nombre": "Camila",
+      "apellidos": "Gutierrez",
+      "correo": "camila.gutierrez@datalab.io",
+      "foto": "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=400",
+      "perfil": "Ingeniero de Datos",
+      "intereses": "spark, hadoop, etl"
+    },
+    {
+      "id": 8,
+      "nombre": "Sebastian",
+      "apellidos": "Morales",
+      "correo": "sebastian.morales@bigdata.corp",
+      "foto": "https://images.unsplash.com/photo-1519345182560-3f2917c472ef?w=400",
+      "perfil": "Ingeniero de Datos",
+      "intereses": "kafka, streaming, microservicios"
+    },
+    {
+      "id": 9,
+      "nombre": "Lucia",
+      "apellidos": "Vargas",
+      "correo": "lucia.vargas@qualitysoft.com",
+      "foto": "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=400",
+      "perfil": "QA Tester",
+      "intereses": "selenium, cypress, performance"
+    },
+    {
+      "id": 10,
+      "nombre": "Mateo",
+      "apellidos": "Silva",
+      "correo": "mateo.silva@frontendpro.dev",
+      "foto": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400",
+      "perfil": "Desarrollador Frontend",
+      "intereses": "nextjs, tailwind, graphql"
+    },
+    {
+      "id": 11,
+      "nombre": "Natalia",
+      "apellidos": "Reyes",
+      "correo": "natalia.reyes@cybersec.net",
+      "foto": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=400",
+      "perfil": "Analista de Seguridad",
+      "intereses": "ciberseguridad, pentesting, forensic"
+    },
+    {
+      "id": 12,
+      "nombre": "Gabriel",
+      "apellidos": "Castro",
+      "correo": "gabriel.castro@agilepro.com",
+      "foto": "https://images.unsplash.com/photo-1507591064344-4c6ce005b128?w=400",
+      "perfil": "Scrum Master",
+      "intereses": "agile, coaching, kanban"
+    },
+    {
+      "id": 13,
+      "nombre": "Andrea",
+      "apellidos": "Mendoza",
+      "correo": "andrea.mendoza@dbadmin.tech",
+      "foto": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=400",
+      "perfil": "Administrador de Bases de Datos",
+      "intereses": "postgresql, mongodb, optimización"
+    },
+    {
+      "id": 14,
+      "nombre": "Ricardo",
+      "apellidos": "Jimenez",
+      "correo": "ricardo.jimenez@infosec.org",
+      "foto": "https://images.unsplash.com/photo-1556157382-97eda2d62296?w=400",
+      "perfil": "Analista de Seguridad",
+      "intereses": "vulnerabilidades, compliance, auditoría"
+    },
+    {
+      "id": 15,
+      "nombre": "Daniela",
+      "apellidos": "Moreno",
+      "correo": "daniela.moreno@uxdesign.studio",
+      "foto": "https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?w=400",
+      "perfil": "Diseñador UI/UX",
+      "intereses": "figma, prototipado, usabilidad"
+    },
+    {
+      "id": 16,
+      "nombre": "Emilio",
+      "apellidos": "Romero",
+      "correo": "emilio.romero@reactdev.io",
+      "foto": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=400",
+      "perfil": "Desarrollador Frontend",
+      "intereses": "react native, expo, mobile"
+    },
+    {
+      "id": 17,
+      "nombre": "Paola",
+      "apellidos": "Aguilar",
+      "correo": "paola.aguilar@testpro.com",
+      "foto": "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=400",
+      "perfil": "QA Tester",
+      "intereses": "playwright, jest, tdd"
+    },
+    {
+      "id": 18,
+      "nombre": "Fernando",
+      "apellidos": "Delgado",
+      "correo": "fernando.delgado@securetech.net",
+      "foto": "https://images.unsplash.com/photo-1522075469751-3df73442bca2?w=400",
+      "perfil": "Analista de Seguridad",
+      "intereses": "ethical hacking, iso27001, gdpr"
+    },
+    {
+      "id": 19,
+      "nombre": "Mariana",
+      "apellidos": "Vega",
+      "correo": "mariana.vega@infosecurity.org",
+      "foto": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400",
+      "perfil": "Analista de Seguridad",
+      "intereses": "incident response, siem, soc"
+    },
+    {
+      "id": 20,
+      "nombre": "Joaquin",
+      "apellidos": "Paredes",
+      "correo": "joaquin.paredes@cybersafe.com",
+      "foto": "https://images.unsplash.com/photo-1566492031773-4f4e44671d66?w=400",
+      "perfil": "Analista de Seguridad",
+      "intereses": "malware analysis, threat intel, blue team"
+    },
+    {
+      "id": 21,
+      "nombre": "Victoria",
+      "apellidos": "Campos",
+      "correo": "victoria.campos@scrumalliance.org",
+      "foto": "https://images.unsplash.com/photo-1494790108755-2616c28470cf?w=500",
+      "perfil": "Scrum Master",
+      "intereses": "scaled agile, leadership, mentoring"
+    },
+    {
+      "id": 22,
+      "nombre": "Rodrigo",
+      "apellidos": "Peña",
+      "correo": "rodrigo.pena@database.expert",
+      "foto": "https://images.unsplash.com/photo-1543132220-3ec99d6bb113?w=400",
+      "perfil": "Administrador de Bases de Datos",
+      "intereses": "oracle, mysql, backup"
+    },
+    {
+      "id": 23,
+      "nombre": "Alejandra",
+      "apellidos": "Ramos",
+      "correo": "alejandra.ramos@quality.assurance",
+      "foto": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400",
+      "perfil": "QA Tester",
+      "intereses": "api testing, postman, newman"
+    },
+    {
+      "id": 24,
+      "nombre": "Nicolas",
+      "apellidos": "Herrera",
+      "correo": "nicolas.herrera@designhub.studio",
+      "foto": "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?w=400",
+      "perfil": "Diseñador UI/UX",
+      "intereses": "sketch, adobe xd, design systems"
+    },
+    {
+      "id": 25,
+      "nombre": "Esperanza",
+      "apellidos": "Medina",
+      "correo": "esperanza.medina@security.pro",
+      "foto": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500",
+      "perfil": "Analista de Seguridad",
+      "intereses": "risk assessment, compliance, auditing"
+    }
+  ]
+}
